@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Member Dashboard Wireframe</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+    header, footer {
+      background: #343a40;
+      color: #fff;
+      padding: 15px 20px;
+    }
+    header nav ul, footer ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    header nav ul li a, footer ul li a {
+      color: #fff;
+      text-decoration: none;
+    }
+    .container {
+      padding: 20px;
+    }
+    .dashboard {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      grid-gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+    .calendar {
+      height: 300px;
+      background: #e9ecef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      color: #495057;
+    }
+    .manuals ul, .progress ul, .quick-links ul, footer ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .map {
+      height: 200px;
+      background: #dee2e6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      color: #495057;
+    }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Water Operator Hotline</h1>
+    <nav>
+      <ul>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#calendar">My Calendar</a></li>
+        <li><a href="#manuals">Manuals</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="#account">My Account</a></li>
+        <li><a href="#logout">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="dashboard">
+      <!-- Left column -->
+      <div>
+        <div class="card" id="calendar">
+          <h2>My Calendar</h2>
+          <div class="calendar">Amelia Calendar Embed Here</div>
+        </div>
+
+        <div class="card manuals" id="manuals">
+          <h2>My Manuals</h2>
+          <ul>
+            <li>Pump Model 123 Maintenance Guide (PDF)</li>
+            <li>Operator Safety Checklist (PDF)</li>
+            <li>Troubleshooting Flowchart (PDF)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>My Pump Location</h2>
+          <div class="map">Google Map Pin Embed</div>
+        </div>
+      </div>
+
+      <!-- Right column -->
+      <div>
+        <div class="card">
+          <h2>Hours Remaining</h2>
+          <p><strong>12</strong> Service Hours Left</p>
+        </div>
+
+        <div class="card progress">
+          <h2>Onboarding Checklist</h2>
+          <ul>
+            <li>[ ] Add system type</li>
+            <li>[ ] Upload pump details</li>
+            <li>[x] Confirm contact information</li>
+            <li>[ ] Schedule first call</li>
+          </ul>
+        </div>
+
+        <div class="card quick-links">
+          <h2>Quick Links</h2>
+          <ul>
+            <li>Book a Call</li>
+            <li>Browse Knowledge Base</li>
+            <li>Support / Contact Admin</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Water Operator Hotline. All rights reserved.</p>
+    <ul>
+      <li><a href="#privacy">Privacy Policy</a></li>
+      <li><a href="#terms">Terms of Service</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
